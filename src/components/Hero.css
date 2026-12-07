@@ -38,13 +38,15 @@
 .hero-title {
   display: flex;
   flex-direction: column;
+  container-type: inline-size;
 }
 
 .hero-line {
   display: block;
   overflow: hidden;
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 9vw, 8.2rem);
+  /* Sized to the title's own width: "FULL-STACK" is ~9.8em wide. */
+  font-size: min(9.6cqi, 8rem);
   font-weight: 800;
   line-height: 0.9;
   letter-spacing: -0.055em;

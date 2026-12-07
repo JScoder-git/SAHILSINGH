@@ -5,7 +5,21 @@
 .skill-rows {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 28px;
+}
+
+.skills .skill-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--paper-mute);
+  margin-bottom: 12px;
+}
+
+.skill-label span {
+  color: var(--lime);
+  margin-right: 8px;
 }
 
 .skill-row {

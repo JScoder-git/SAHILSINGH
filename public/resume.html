@@ -75,54 +75,73 @@
     </div>
     <main class="page">
       <h1>SAHIL SINGH</h1>
-      <p class="role">Software Development Engineer · React · Electron.js · TypeScript</p>
+      <p class="role">Full-Stack Software Engineer · Node.js · NestJS · React 19 · TypeScript · Electron.js</p>
       <p class="meta">
         +91 78891 43859 ·
         <a href="mailto:sahilserrka058@gmail.com">sahilserrka058@gmail.com</a> ·
         <a href="https://sahilsingh.me">sahilsingh.me</a> ·
         <a href="https://www.linkedin.com/in/sahilserrka/">linkedin/sahilserrka</a> ·
         <a href="https://github.com/JScoder-git">github/JScoder-git</a> ·
-        Chandigarh
+        Chandigarh, India
       </p>
 
       <h2>Professional Summary</h2>
       <p>
-        Software Development Engineer at PSquare (May 2025–Present). Built SURYACON, a construction ERP
-        with a 20+ engineer team, and shipped TUDOOR solo at tudoor.co (web + Capacitor). Strong in React,
-        Redux/RTK Query, offline-first UI, Electron, and NestJS/Express APIs.
+        Full-Stack Software Engineer with 1.5+ years of production experience in Node.js, NestJS, React 19,
+        TypeScript, Electron.js, and offline-first architectures. Led frontend and systems engineering for 20+
+        developer teams, built high-throughput REST/WebSocket APIs, authored the open-source CRDT sync engine
+        JSync, and drove sub-65ms latency optimizations.
       </p>
 
       <h2>Technical Skills</h2>
-      <p class="skills"><strong>Frontend:</strong> JavaScript (ES6+), TypeScript, React 19, Redux Toolkit, Zustand, TanStack Query, Vite, Tailwind, Framer Motion</p>
-      <p class="skills"><strong>Desktop &amp; Mobile:</strong> Electron.js (IPC, multi-platform builds), Capacitor (Android/iOS), better-sqlite3</p>
-      <p class="skills"><strong>Backend:</strong> Node.js, Express, NestJS, Fastify, Socket.io, BullMQ, Prisma, PostgreSQL, MongoDB, Redis</p>
-      <p class="skills"><strong>Cloud &amp; Auth:</strong> AWS (EC2, S3, SES, SNS, CloudFront), Docker, JWT, Google OAuth/PKCE, RBAC, AES-256</p>
+      <p class="skills"><strong>Languages &amp; Frontend:</strong> JavaScript (ES6+), TypeScript, React 19, Redux Toolkit, Zustand, TanStack Query, Electron.js, Capacitor, Vite, Tailwind CSS</p>
+      <p class="skills"><strong>Backend &amp; Microservices:</strong> Node.js, Express.js, NestJS, Fastify, REST APIs, Socket.io, WebSocket, BullMQ, Worker Threads, Go (microservices)</p>
+      <p class="skills"><strong>Databases &amp; Sync:</strong> PostgreSQL, Prisma ORM, MongoDB, SQLite (better-sqlite3, worker threads), Redis, PouchDB, Supabase, Vector Clocks / CRDTs</p>
+      <p class="skills"><strong>Cloud, Security &amp; Tools:</strong> AWS (EC2, S3, SES, SNS), Docker, k6 Load Testing, Razorpay, RevenueCat, AES-256-GCM, OAuth/PKCE, RBAC, Git, Turborepo</p>
 
       <h2>Professional Experience</h2>
 
       <div class="job">
         <div class="job-top">
-          <strong>Solo Full-Stack Developer — PSquare · TUDOOR</strong>
-          <em>Jun 2026 – Aug 2026</em>
+          <strong>Full-Stack Software Engineer — AceCode Lab</strong>
+          <em>Sept 2026 – Present</em>
         </div>
-        <p>Mohali, India · Public live product (tudoor.co)</p>
+        <p>Noida, UP, India</p>
         <ul>
-          <li>Shipped the public EdTech marketplace alone — web plus Capacitor Android/iOS.</li>
-          <li>Built Express 5 + Prisma + PostgreSQL API with Redis, Socket.io chat, BullMQ, Razorpay + RevenueCat.</li>
-          <li>Geo marketplace (requirements → proposals → matches). ~65ms avg / ~126ms p95 under k6.</li>
+          <li>Engineered real-time Fraud Detection Software and Match Integrity Monitors, building multi-grid telemetry widgets with sub-50ms render latency and cutting DB IOPS overhead by 35% via isolated fraud-check pipelines.</li>
+          <li>Developed scalable full-stack modules for enterprise CRM and ERP systems, streamlining multi-tenant data workflows, complex RBAC, and automated reporting engines.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-top">
-          <strong>Software Development Engineer — PSquare · SURYACON</strong>
+          <strong>Frontend Team Lead — PSquare · SB HRMS (Sethi Brothers Client)</strong>
+          <em>Aug 2026 – Sept 2026</em>
+        </div>
+        <ul>
+          <li>Led frontend architecture and API contracts for a 10+ developer team across 12+ HR modules using React 19, TypeScript, TanStack Query, and Zustand.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <strong>Solo Full-Stack Owner — PSquare · TUDOOR (tudoor.co)</strong>
+          <em>Jun 2026 – Aug 2026</em>
+        </div>
+        <ul>
+          <li>Architected and launched TUDOOR solo on Web, Android, and iOS (Capacitor) with Express 5, Prisma, PostgreSQL, Redis, Socket.io, scaling to 1,000+ users.</li>
+          <li>Benchmarked API latency to ≈65 ms avg under k6 load tests (5,000+ stress requests, 0 5xx) and integrated Razorpay/RevenueCat webhooks with BullMQ.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <strong>Systems / Data Layer SDE — PSquare · SURYACON (Construction ERP)</strong>
           <em>Aug 2025 – Jun 2026</em>
         </div>
-        <p>Mohali, India · Construction ERP · 20+ engineers</p>
         <ul>
-          <li>Built frontend for Electron ERP — 7 role UIs, 59 IPC handlers, ~700 TS/TSX files.</li>
-          <li>Owned Redux Toolkit + RTK Query (38 slices, ~450 endpoints) across Billing, Inventory, PO, HR.</li>
-          <li>Built offline-first encrypted SQLite (AES + zlib). Sync 30s → 5s. 40% less storage. 85% smaller payloads.</li>
+          <li>Built offline-first encrypted SQLite layer (AES-256 + zlib worker thread) for 10,000+ records across 20+ sites, reducing sync from 30s to 5s and storage usage by 40%.</li>
+          <li>Engineered 59 IPC handlers, 38 Redux slices / 450+ endpoints, and 7-role RBAC with role-isolated DBs, cutting API network payload size by 85%.</li>
         </ul>
       </div>
 
@@ -131,56 +150,69 @@
           <strong>Software Developer — PSquare · CEPPL</strong>
           <em>May 2025 – Aug 2025</em>
         </div>
-        <p>Mohali, India</p>
         <ul>
-          <li>Built a private firm operations dashboard (React + Redux Toolkit + Vite) with org-restricted access.</li>
-          <li>Reporting UI with PDF/Excel export flows (jsPDF, XLSX) and reusable module components.</li>
+          <li>Built enterprise reporting dashboard in React and Redux Toolkit for 200+ internal users, decreasing document export latency by 65% via jsPDF/XLSX streams.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-top">
-          <strong>Full-Stack Developer — Navodita Infotech · JS:MEDIA</strong>
+          <strong>Full-Stack Developer (MERN Stack) — Navodita Infotech · JS:MEDIA</strong>
           <em>Dec 2024 – Apr 2025</em>
         </div>
-        <p>Pune, India</p>
+        <p>Pune, MH, India</p>
         <ul>
-          <li>Built React social feed, messaging UI, and realtime chat for 500+ users / 1,000+ daily messages.</li>
-          <li>Express + MongoDB APIs, JWT auth, and a dedicated Socket.io service.</li>
+          <li>Built Node.js/Express APIs and Socket.io chat serving 500+ accounts and 1,000+ daily messages with JWT auth and &lt;100ms socket response time.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-top">
-          <strong>Full-Stack Developer — TripIt India</strong>
+          <strong>Full-Stack Developer Intern — TripIt India</strong>
           <em>Aug 2024 – Dec 2024</em>
         </div>
         <p>Delhi, India</p>
         <ul>
-          <li>Developed booking UI and REST APIs for tours, international packages, custom requests, and blog.</li>
-          <li>JWT-secured booking flows on MongoDB supporting $50K+ in bookings.</li>
+          <li>Developed 25+ RESTful API endpoints and React UI modules for a travel platform processing $50K+ in booking volume using Express, MongoDB, and Docker.</li>
+        </ul>
+      </div>
+
+      <h2>Key Projects &amp; Open-Source</h2>
+      <div class="job">
+        <div class="job-top">
+          <strong>TUDOOR — EdTech Marketplace · tudoor.co</strong>
+          <em>React 19, Express 5, Prisma, PostgreSQL, Redis, Socket.io, Capacitor</em>
+        </div>
+        <ul>
+          <li>Engineered and deployed a multi-platform teacher-student marketplace live across Web, Android, and iOS (Capacitor) supporting 1,000+ active users.</li>
+          <li>Achieved ≈65 ms avg latency under k6 load tests (5,000+ stress requests, 0 5xx); integrated Razorpay, RevenueCat webhooks, and BullMQ worker queues.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-top">
+          <strong>JSync Engine — Open-Source Realtime Sync Engine (v0.7.8, npm)</strong>
+          <em>TypeScript, Fastify, WebSocket, SQLite, CRDTs</em>
+        </div>
+        <ul>
+          <li>Published npm sync package and React/RN SDKs supporting &lt;5ms local SQLite query latency; implemented CRDTs (LWW, OR-Set), cutting bandwidth by 60–80%.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-top">
+          <strong>GEXUS Esports Platform — gexus.tech</strong>
+          <em>NestJS, React 19, Go, Prisma, PostgreSQL, MongoDB, AWS S3</em>
+        </div>
+        <ul>
+          <li>Built NestJS backend (43 Prisma models) managing tournament escrows/wallets and a dedicated Go microservice for 100MB+ S3 media uploads.</li>
         </ul>
       </div>
 
       <h2>Education</h2>
       <div class="job-top">
-        <strong>Bachelor of Engineering — Computer Science, Chandigarh University</strong>
+        <strong>Bachelor of Engineering (B.E.) in Computer Science &amp; Engineering — Chandigarh University, Punjab</strong>
         <em>2021 – 2025</em>
       </div>
-
-      <h2>Key Projects</h2>
-      <div class="job">
-        <strong>JSync Engine (npm v0.7.8)</strong>
-        <ul>
-          <li>Offline-first sync SDK with SQLite, Fastify WebSocket server, CRDTs, and 60–80% less bandwidth.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <strong>GEXUS — gexus.tech</strong>
-        <ul>
-          <li>NestJS + React 19 esports platform: tournaments, escrow marketplace, Go/S3 uploads, Razorpay wallets.</li>
-        </ul>
-      </div>
+      <p>Coursework: Data Structures, Operating Systems, DBMS, Computer Networks, System Design</p>
     </main>
   </body>
 </html>

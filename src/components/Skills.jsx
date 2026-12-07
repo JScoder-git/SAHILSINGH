@@ -21,7 +21,7 @@ const Skills = () => {
         })
 
         gsap.fromTo(
-          '.skill-row',
+          '.skill-group',
           { y: 40, autoAlpha: 0 },
           {
             y: 0,
@@ -73,13 +73,18 @@ const Skills = () => {
 
       <div className="skill-rows">
         {skillRows.map((row, i) => (
-          <div key={i} className={`skill-row ${i % 2 ? 'is-reverse' : ''}`}>
-            <div className="skill-track">
-              {[...row, ...row, ...row].map((item, idx) => (
-                <span key={`${item}-${idx}`} className="skill-pill">
-                  {item}
-                </span>
-              ))}
+          <div key={row.label} className="skill-group">
+            <p className="container skill-label">
+              <span>0{i + 1}</span> {row.label}
+            </p>
+            <div className={`skill-row ${i % 2 ? 'is-reverse' : ''}`}>
+              <div className="skill-track">
+                {[...row.items, ...row.items, ...row.items].map((item, idx) => (
+                  <span key={`${item}-${idx}`} className="skill-pill">
+                    {item}
+                  </span>
+                ))}
+              </div>
             </div>
           </div>
         ))}

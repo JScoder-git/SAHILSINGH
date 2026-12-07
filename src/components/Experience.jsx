@@ -99,7 +99,7 @@ const Experience = () => {
               <p className="section-index">03 — Experience</p>
               <h2 className="section-title">Selected roles.</h2>
             </div>
-            <p className="section-kicker">Scroll sideways through the work — TUDOOR first, then the path in.</p>
+            <p className="section-kicker">Scroll sideways through the path — from the first internship to the current role.</p>
           </div>
         </div>
 

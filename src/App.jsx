@@ -3,6 +3,7 @@ import Lenis from 'lenis'
 import { gsap, ScrollTrigger } from './lib/gsap'
 
 import Preloader from './components/Preloader'
+import ResumeOverlay from './components/ResumeOverlay'
 import CustomCursor from './components/CustomCursor'
 import ParticlesBg from './components/ParticlesBg'
 import Navbar from './components/Navbar'
@@ -104,6 +105,7 @@ function App() {
   return (
     <div ref={appRef} className="app">
       <Preloader onComplete={() => setReady(true)} />
+      <ResumeOverlay lenisRef={lenisRef} />
       <div className="scroll-progress" />
       <div className="grain" />
       <CustomCursor />

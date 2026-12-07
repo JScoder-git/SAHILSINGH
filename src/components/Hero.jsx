@@ -83,18 +83,18 @@ const Hero = ({ ready }) => {
         </p>
 
         <h1 className="hero-title">
-          <span className="hero-line">Software</span>
-          <span className="hero-line italic">development</span>
+          <span className="hero-line">Full-stack</span>
+          <span className="hero-line italic">software</span>
           <span className="hero-line">Engineer</span>
         </h1>
 
         <div className="hero-bottom">
           <p className="hero-copy">
-            {profile.name} — {profile.location}. Shipped{' '}
+            {profile.name} — {profile.location}. Engineer at AceCode Lab. Shipped{' '}
             <a href="https://tudoor.co" target="_blank" rel="noreferrer" data-cursor="Live">
               TUDOOR
             </a>{' '}
-            solo, and built SURYACON with a 20+ engineer team.
+            solo, led frontend for SB HRMS, and built SURYACON with a 20+ engineer team.
           </p>
 
           <div className="hero-cta">

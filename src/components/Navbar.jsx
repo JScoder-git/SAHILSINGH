@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { gsap, useGSAP } from '../lib/gsap'
 import { navLinks, profile } from '../data'
+import ResumeDownload from './ResumeDownload'
 import './Navbar.css'
 
 const Navbar = ({ ready }) => {
@@ -79,9 +80,7 @@ const Navbar = ({ ready }) => {
               {link.name}
             </a>
           ))}
-          <a href={profile.resume} className="btn btn-primary nav-resume" target="_blank" rel="noreferrer" data-cursor="CV">
-            Resume
-          </a>
+          <ResumeDownload className="nav-resume" />
         </div>
 
         <button
@@ -104,9 +103,7 @@ const Navbar = ({ ready }) => {
           ))}
         </div>
         <div className="overlay-foot">
-          <a href={profile.resume} target="_blank" rel="noreferrer">
-            Resume
-          </a>
+          <ResumeDownload variant="link" />
           <a href={profile.email && `mailto:${profile.email}`}>{profile.email}</a>
           <a href={profile.github} target="_blank" rel="noreferrer">
             GitHub
