@@ -1,0 +1,208 @@
+.resume-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2600;
+  display: none;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.ro-panel {
+  position: absolute;
+  inset: 0;
+}
+
+.ro-panel-lime {
+  background: var(--lime);
+  z-index: 1;
+}
+
+.ro-panel-ink {
+  background: #070707;
+  z-index: 2;
+}
+
+.ro-content {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
+  padding: clamp(20px, 4vw, 48px);
+}
+
+.ro-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--paper-mute);
+}
+
+.ro-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3vh, 28px);
+  container-type: inline-size;
+}
+
+.ro-sheet {
+  position: relative;
+  width: clamp(84px, 9vw, 110px);
+  aspect-ratio: 3 / 4;
+  background: var(--paper);
+  border-radius: 6px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.ro-stamp {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--lime);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(212, 255, 90, 0.35);
+}
+
+.ro-stamp svg {
+  width: 15px;
+  height: 15px;
+  stroke: var(--ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ro-tray {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: clamp(110px, 17vh, 170px);
+  width: 56px;
+  height: 56px;
+  margin: 0 auto;
+  border-radius: 16px;
+  border: 1px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  color: var(--paper-dim);
+  transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.ro-tray.is-full {
+  color: var(--ink);
+  background: var(--lime);
+  border-color: var(--lime);
+}
+
+.ro-tray svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ro-sheet-head {
+  display: block;
+  width: 60%;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--lime);
+  margin-bottom: 4px;
+}
+
+.ro-line {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(10, 10, 10, 0.2);
+  transform-origin: left center;
+}
+
+.ro-word {
+  display: flex;
+  font-family: var(--font-display);
+  /* "RESUME" is ~7.2em wide; size it to the column so it never clips. */
+  font-size: min(13cqi, 12.5rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.85;
+  color: var(--paper);
+  margin: 0;
+}
+
+.ro-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 0 0.02em;
+}
+
+.ro-char {
+  display: inline-block;
+}
+
+.ro-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.2vw, 1.6rem);
+  color: var(--paper-dim);
+  text-align: center;
+}
+
+.ro-sub em {
+  color: var(--lime);
+}
+
+.ro-foot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.ro-status {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--paper-dim);
+}
+
+.ro-count {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.8;
+  color: var(--lime);
+  font-variant-numeric: tabular-nums;
+}
+
+.ro-bar {
+  grid-column: 1 / -1;
+  height: 2px;
+  background: var(--line-strong);
+  margin-top: 14px;
+}
+
+.ro-bar-fill {
+  height: 100%;
+  background: var(--lime);
+  transform: scaleX(0);
+  transform-origin: left center;
+}

@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { gsap, useGSAP } from '../lib/gsap'
 import { revealUp } from '../lib/reveal'
 import { profile } from '../data'
+import ResumeDownload from './ResumeDownload'
 import './Footer.css'
 
 const Footer = () => {
@@ -37,22 +38,21 @@ const Footer = () => {
 
       <div className="container footer-grid">
         <div>
-          <p>Software Development Engineer</p>
+          <p>Full-Stack Software Engineer</p>
           <p>Offline-first systems, Electron ERPs, live products.</p>
         </div>
         <div className="footer-cols">
           <div>
             <h4>Navigate</h4>
             <a href="#about">About</a>
+            <a href="#skills">Skills</a>
             <a href="#experience">Work</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
           </div>
           <div>
             <h4>Connect</h4>
-            <a href={profile.resume} target="_blank" rel="noreferrer">
-              Resume
-            </a>
+            <ResumeDownload variant="link" />
             <a href={`mailto:${profile.email}`}>Email</a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer">
               LinkedIn

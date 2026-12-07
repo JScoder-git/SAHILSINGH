@@ -141,13 +141,13 @@ const Contact = () => {
               </li>
             </ul>
             <div className="contact-socials">
-              <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
                 <FaLinkedin />
               </a>
-              <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub">
+              <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub (JScoder-git)" title="GitHub · JScoder-git">
                 <FaGithub />
               </a>
-              <a href={profile.githubAlt} target="_blank" rel="noreferrer" aria-label="GitHub alt">
+              <a href={profile.githubAlt} target="_blank" rel="noreferrer" aria-label="GitHub (Sahil-ps)" title="GitHub · Sahil-ps">
                 <FaGithub />
               </a>
             </div>
@@ -157,16 +157,16 @@ const Contact = () => {
             <div className="form-row">
               <label>
                 Name
-                <input name="name" value={formData.name} onChange={handleChange} required placeholder="Your name" />
+                <input name="name" autoComplete="name" value={formData.name} onChange={handleChange} required placeholder="Your name" />
               </label>
               <label>
                 Email
-                <input type="email" name="email" value={formData.email} onChange={handleChange} required placeholder="you@studio.com" />
+                <input type="email" name="email" autoComplete="email" value={formData.email} onChange={handleChange} required placeholder="you@studio.com" />
               </label>
             </div>
             <label>
               Subject
-              <input name="subject" value={formData.subject} onChange={handleChange} required placeholder="A new product, a team, a brief" />
+              <input name="subject" autoComplete="off" value={formData.subject} onChange={handleChange} required placeholder="A new product, a team, a brief" />
             </label>
             <label>
               Message
